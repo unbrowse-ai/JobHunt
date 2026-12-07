@@ -35,7 +35,7 @@ rebuild publicly.
 ### macOS & Linux
 
 1. Install and start [Unbrowse](https://unbrowse.ai/#install) for direct first-party API routes, per-site sessions, and the local encrypted password manager vault (optional — JobHunt falls back automatically to its built-in browser when Unbrowse isn't running).
-2. Run **`./setup.sh`** (creates `.venv`, installs dependencies + the official `unbrowse` Python SDK from `unbrowse-ai/unbrowse-core`, and installs headless Chromium for PDF rendering).
+2. Run **`./setup.sh`** (creates `.venv`, installs dependencies including `unbrowse-py` from PyPI, and installs headless Chromium for PDF rendering).
 3. Run **`./run.sh`**. Your browser opens at `http://127.0.0.1:8765`.
 
 ### Windows
